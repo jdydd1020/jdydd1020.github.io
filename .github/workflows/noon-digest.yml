@@ -1,0 +1,48 @@
+name: 铝研文库 · 中午飞书简报
+on:
+  workflow_dispatch:
+    inputs:
+      preview:
+        description: 仅预览不发送
+        type: boolean
+        default: false
+  schedule:
+    - cron: '0 4 * * *'
+permissions:
+  contents: write
+concurrency:
+  group: al-library-noon-digest
+  cancel-in-progress: false
+jobs:
+  deliver:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: 发送中午飞书简报
+        env:
+          SITE_URL: "https://jdydd1020.github.io"
+          FEISHU_APP_ID: ${{ secrets.FEISHU_APP_ID }}
+          FEISHU_APP_SECRET: ${{ secrets.FEISHU_APP_SECRET }}
+          FEISHU_OPEN_ID: ${{ secrets.FEISHU_OPEN_ID }}
+        run: |
+          if [ "${{ inputs.preview }}" = "true" ]; then
+            python3 scripts/send_daily_cloud.py --preview
+          else
+            python3 scripts/send_daily_cloud.py
+          fi
+      - name: 保存云端投递回执
+        if: inputs.preview != true
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add .cloud_receipts/
+          if git diff --cached --quiet; then
+            echo "No new receipt to commit."
+          else
+            git commit -m "chore: save noon digest receipt"
+            git push
+          fi

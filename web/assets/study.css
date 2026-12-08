@@ -1,0 +1,51 @@
+.focusbox{padding:1.2rem 1.4rem;background:#eef4f7;border-left:4px solid #286775;margin:1.2rem 0}
+.focusbox h2,.practice h2{margin-top:0}
+.practice{border:1px solid #bfd1db;padding:1.2rem 1.4rem;border-radius:8px;margin:1.6rem 0}
+.practice button,.practice label{display:block;width:100%;text-align:left;border:1px solid #b6c7d3;border-radius:4px;padding:.65rem 1rem;margin:.5rem 0;background:white;color:var(--ink);font-size:1rem}
+.practice button:hover,.practice label:focus-within{background:#f0f5fa}
+.practice input{width:18px;height:18px;vertical-align:middle;margin-right:.6rem}
+.practice [role=status]{color:#234954;font-weight:500}
+.practice [role=status]:not(:empty){padding:.5rem .75rem;background:#edf6f4}
+.study-actions{display:flex;flex-wrap:wrap;align-items:center;gap:12px}.source-meta a{margin-right:.6rem}
+@media print{header,footer,.skip,.pager,.study-actions,.crumb{display:none}.reading,article{max-width:none;padding:0;border:0}.focusbox{break-inside:avoid}}
+
+
+button[hidden]{display:none}
+
+.book-unit{border-top:1px solid var(--line);margin-top:2.5rem;padding-top:1.25rem;scroll-margin-top:1rem}
+.book h2{margin:1rem 0 .6rem}.book h3{font-size:1.1rem;margin:1.15rem 0 .25rem}
+.book h3+p{margin-top:0}.book-lead{font-size:1.12rem;color:#25475a}
+.book-chapter,.book-refs, .book figcaption{font-size:.9rem;color:#415e70}
+.book figcaption{margin-top:.3rem}.book figure{margin:1.1rem 0}.book figure img{width:100%;display:block}
+.book-example,.book-practice{margin:1.1rem 0;padding:.5rem 1.1rem;background:#eef5f6;border-left:3px solid #42828b}
+.book-practice{background:#f2f4f8;border-color:#818fa6}.book-example h3,.book-practice h3{margin-top:.3rem}
+.book summary{color:#124d7c;cursor:pointer;font-weight:600}.book-toc li{padding:.2rem 0}
+@media print{
+  @page{size:A4;margin:15mm 17mm 17mm}
+  body:has(.book){background:#fff;color:#182b3b;font:10.5pt/1.55 "PingFang SC",sans-serif}
+  .reading:has(.book),article:has(.book){margin:0;padding:0;border:0;max-width:none;line-height:1.55}
+  article:has(.book)>h1{font-size:26pt;margin:1.4cm 0 .4cm}
+  .book-unit{break-before:page;border:0;margin:0;padding:0}
+  .book-chapter{letter-spacing:.06em;font-weight:600;color:#386977}
+  .book h2{font-size:18pt;line-height:1.35;margin:4mm 0}
+  .book h3{font-size:11.5pt;margin:3mm 0 1mm}
+  .book p{margin:2mm 0}.book-lead{font-size:12pt}
+  .book .book-toc{line-height:1.95}.book-toc a{color:inherit}
+  .book-example,.book-practice{margin:3mm 0;padding:1mm 3mm;break-inside:avoid}
+  .book figure{margin:2mm 0}.book figure img{max-height:44mm;object-fit:contain}
+  .book-refs,.book figcaption{font-size:8.5pt}
+  .book-download{display:none}.book details summary{list-style:none;font-size:9pt}
+}
+
+.learning-directory { margin: 2rem 0 2.5rem; }
+.learning-directory h2 { margin: 0 0 .875rem; font-size: 1.65rem; }
+.learning-grid, .learning-tools ul { list-style: none; padding: 0; margin: 0; }
+.learning-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr)); gap: .75rem; }
+.learning-grid a { display: block; height: 100%; padding: 1rem 1.15rem; border: 1px solid var(--line); background: white; border-radius: .5rem; text-decoration: none; }
+.learning-grid a:hover, .learning-grid a:focus-visible { border-color: var(--blue); }
+.learning-grid strong { font-size: 1.12rem; }
+.learning-grid span { display: block; margin-top: .35rem; color: var(--muted); font-size: .95rem; line-height: 1.6; }
+.learning-tools, .learning-tools ul { display: flex; flex-wrap: wrap; align-items: baseline; gap: .25rem 1.25rem; }
+.learning-tools { margin: .85rem 0; }
+.learning-tools h3 { margin: 0; font-size: 1rem; }
+.learning-tools a { display: inline-flex; align-items: center; min-height: 2.75rem; font-size: .95rem; }

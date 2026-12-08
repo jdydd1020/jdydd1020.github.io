@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-01",
+  "summary": "首期补录两篇已发表的开放论文。两篇都能沿加工过程追到组织或性能的测量位置。",
+  "coverage": "核对四刊官方入口。中文《中国有色金属学报》新站本次只返回页面框架，最新卷期仍待编辑部目录核实。",
+  "papers": [
+    {
+      "id": "J01",
+      "journal": "1073-5623",
+      "doi": "10.1007/s11661-022-06846-4",
+      "date": "2022-10-30 在线，2023年1月入卷",
+      "title": "Influence of Hot Band Annealing on Cold-Rolled Microstructure and Recrystallization in AA 6016",
+      "authors": "Elisa Cantergiani 等",
+      "url": "https://link.springer.com/article/10.1007/s11661-022-06846-4",
+      "locator": "开放正文 §2.1、图19、§4",
+      "take": "在这组三卷 AA6016 汽车板中，先经过热轧带中间退火的材料，最终固溶退火后立方织构的体积分数和强度均较低。这里的织构强度指晶粒取向的集中程度。",
+      "limit": "仅限所研究的 AA6016 来料和试验路线。"
+    },
+    {
+      "id": "J02",
+      "journal": "1003-6326",
+      "doi": "10.1016/S1003-6326(24)66755-5",
+      "date": "2025年5月卷期",
+      "title": "Microstructure, mechanical properties, and formability of 1030B Al strip manufactured by ultrasound-assisted continuous casting direct rolling",
+      "authors": "张莉、李晓谦、葛尚、黄冠、蒋日鹏、谢敬佩、关绍康",
+      "url": "https://tnmsc.csu.edu.cn/EN/PDF/10.1016/S1003-6326%2824%2966755-5",
+      "locator": "开放正文 §2.1–2.2、图1–4、表1–2、§3.2",
+      "take": "在文中 1030B 连铸连轧线上，与未处理组相比，超声熔体处理组在三个横向取样位置的铸态 α-Al 晶粒尺寸降低了 28.6%–33.0%。作者随后用轧带组织与成形试验跟踪变化。",
+      "limit": "适用于研究中的 Hazelett 连铸连轧线与 1030B 产品。"
+    }
+  ]
+}

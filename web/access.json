@@ -1,0 +1,228 @@
+{
+  "C03": {
+    "links": [
+      [
+        "期刊全文 PDF",
+        "https://www.chinamet.cn/zgyj/cn/article/pdf/preview/10.13228/j.boyuan.issn1006-9356.20220825.pdf"
+      ]
+    ],
+    "note": "本站记录核至摘要，全文可从期刊下载。"
+  },
+  "F02": {
+    "links": [
+      [
+        "MIT 课件 PDF · 第 3 页杠杆法",
+        "https://ocw.mit.edu/courses/3-012-fundamentals-of-materials-science-fall-2005/36c28657742c065fe250e0ff72cf3fe2_lec18t.pdf#page=3"
+      ]
+    ]
+  },
+  "F04": {
+    "links": [
+      [
+        "Wiley 第 3 章讲义 PDF · 第 4 页",
+        "https://epdc.wiley.com/pub/docs/d11edae7-f4c7-4463-afa4-57eb98cb21fd#page=4"
+      ]
+    ],
+    "note": "Wiley 公开的是学生讲义与试读。整本教材须借阅或购买。"
+  },
+  "P01": {
+    "links": [
+      [
+        "大学仓储 · 作者接收稿 PDF",
+        "https://dspacemainprd01.lib.uwaterloo.ca/server/api/core/bitstreams/723d90c3-cd2f-4375-8340-e2b73f00884b/content"
+      ]
+    ],
+    "canonical_label": "大学仓储记录"
+  },
+  "J01": {
+    "links": [
+      [
+        "在本站读论文全文 PDF",
+        "/j01-article.pdf"
+      ],
+      [
+        "作者机构全文 PDF",
+        "https://pure.mpg.de/rest/items/item_3470830_4/component/file_3470831/content"
+      ]
+    ],
+    "canonical_label": "期刊文章页",
+    "note": "本站提供作者署名的原版 PDF，按文内 CC BY 4.0 许可分享。"
+  },
+  "C04": {
+    "links": [
+      [
+        "在本站读论文全文 PDF",
+        "/c04-article.pdf"
+      ],
+      [
+        "出版方全文 PDF",
+        "https://link.springer.com/content/pdf/10.1007/s11663-021-02310-7.pdf"
+      ]
+    ],
+    "canonical_label": "期刊文章页",
+    "note": "本站提供作者署名的原版 PDF，按文内 CC BY 4.0 许可分享。"
+  },
+  "R06": {
+    "links": [
+      [
+        "在本站读论文全文 PDF",
+        "/r06-article.pdf"
+      ],
+      [
+        "出版方全文 PDF",
+        "https://mdpi-res.com/d_attachment/crystals/crystals-11-01428/article_deploy/crystals-11-01428-v2.pdf"
+      ]
+    ],
+    "canonical_label": "期刊文章页",
+    "note": "本站提供作者署名的原版 PDF，按文内 CC BY 4.0 许可分享。"
+  },
+  "P02": {
+    "links": [
+      [
+        "出版方全文 PDF",
+        "https://mdpi-res.com/d_attachment/metals/metals-13-01636/article_deploy/metals-13-01636-v2.pdf"
+      ]
+    ],
+    "canonical_label": "期刊文章页"
+  },
+  "R05": {
+    "links": [
+      [
+        "出版方全文 PDF",
+        "https://mdpi-res.com/d_attachment/materials/materials-13-00469/article_deploy/materials-13-00469-v2.pdf"
+      ]
+    ],
+    "canonical_label": "期刊文章页"
+  },
+  "R10": {
+    "links": [
+      [
+        "出版方全文 PDF",
+        "https://mdpi-res.com/d_attachment/metals/metals-13-00118/article_deploy/metals-13-00118-v2.pdf"
+      ]
+    ],
+    "canonical_label": "期刊文章页"
+  },
+  "Q03": {
+    "links": [
+      [
+        "出版方全文 PDF",
+        "https://mdpi-res.com/d_attachment/metals/metals-15-00377/article_deploy/metals-15-00377.pdf"
+      ]
+    ],
+    "canonical_label": "期刊文章页"
+  },
+  "R07": {
+    "links": [
+      [
+        "IET 原版论文 PDF（Semantic Scholar）",
+        "https://pdfs.semanticscholar.org/c9d3/7bfbf677817f955ba23589066a56085ba023.pdf"
+      ]
+    ],
+    "canonical_label": "期刊文章页"
+  },
+  "C02": {
+    "links": [
+      [
+        "代尔夫特理工大学 · 同文题录",
+        "https://research.tudelft.nl/en/publications/macrosegregation-in-direct-chill-casting-of-aluminium-alloys/"
+      ]
+    ],
+    "reading_url": "/source/C02/",
+    "canonical_label": "Brunel 大学仓储（连接不稳定）",
+    "note": "本次未能从仓储直达全文。题录可核作者、题名与 DOI；本站第三站讲解微观偏析和宏观偏析。"
+  },
+  "P04": {
+    "links": [
+      [
+        "作者机构配套报告（日文 PDF，2020 年）",
+        "https://www.uacj.co.jp/development/rd/review/vol7no1/pdf/vol7no1_02.pdf"
+      ]
+    ],
+    "reading_url": "/source/P04/",
+    "canonical_label": "2018 年原论文 DOI（可能需验证）",
+    "note": "站内中文讲读对应 2018 年论文。2020 年报告可对照试轧过程，两份资料分别引用。"
+  },
+  "R08": {
+    "links": [
+      [
+        "同文题录 · OpenAlex",
+        "https://openalex.org/W2048151608"
+      ]
+    ],
+    "reading_url": "/learn/papers/R08/",
+    "canonical_label": "出版方摘要（可能需验证）",
+    "note": "站内讲读依据出版方摘要。此次未核到可直接阅读的公开全文。"
+  },
+  "C06": {
+    "links": [
+      [
+        "期刊全文 PDF（约 14 MB）",
+        "https://castjournals.cast.org.cn/joweb/qcgyycl/CN/PDF/10.19710/J.cnki.1003-8817.20240152"
+      ]
+    ],
+    "canonical_label": "期刊网页版全文"
+  },
+  "Q01": {
+    "links": [
+      [
+        "协会图册 PDF · 印刷第 1 页",
+        "https://www.alufoil.org/files/images_alufoil/about_alufoil/reference_library/surface_characteristics/Aluminium_Foil_Surface_Characteristics_Catalogue_June20.pdf#page=2"
+      ]
+    ],
+    "canonical_label": "协会图册目录"
+  },
+  "Q02": {
+    "links": [
+      [
+        "打开日文全文 PDF",
+        "https://www.jstage.jst.go.jp/article/sosei/59/695/59_235/_pdf/-char/en"
+      ]
+    ],
+    "canonical_label": "期刊英文摘要"
+  },
+  "C01": {
+    "links": [
+      [
+        "编辑部全文 PDF · 第2页图1–2",
+        "https://www.special-cast.com/rc-pub/front/front-article/download/46094645/lowqualitypdf/Formation%20Mechanism%20and%20Influencing%20Factors%20of%20Surface%20Defects%20in%20Semi-Continuous%20Casting%20Aluminum%20Alloy.pdf#page=2"
+      ],
+      [
+        "DOI 题录",
+        "https://doi.org/10.15980/j.tzzz.2021.01.022"
+      ]
+    ],
+    "canonical_label": "旧期刊入口（访问可能受限）",
+    "note": "2026 年 12 月 2 日核对编辑部六页全文。第 2 页（印刷页 109）图 1 是铸锭液穴，图 2 展示冷隔形貌和形成过程。"
+  },
+  "J03": {
+    "links": [
+      [
+        "轧制与退火条件，第 32 页",
+        "https://tnmsc.csu.edu.cn/EN/PDF/10.1016/S1003-6326%2824%2966663-X#page=3"
+      ],
+      [
+        "四组冲杯和拉伸结果，表 6",
+        "https://tnmsc.csu.edu.cn/EN/PDF/10.1016/S1003-6326%2824%2966663-X#page=11"
+      ]
+    ],
+    "canonical_label": "编辑部开放全文"
+  },
+  "J04": {
+    "links": [
+      [
+        "材料与加工路线，表 1 和图 1",
+        "https://tnmsc.csu.edu.cn/EN/PDF/10.1016/S1003-6326%2826%2967125-7#page=3"
+      ],
+      [
+        "退火前后拉伸结果，表 2",
+        "https://tnmsc.csu.edu.cn/EN/PDF/10.1016/S1003-6326%2826%2967125-7#page=7"
+      ],
+      [
+        "1 小时达到 95% 再结晶的估算，图 16",
+        "https://tnmsc.csu.edu.cn/EN/PDF/10.1016/S1003-6326%2826%2967125-7#page=14"
+      ]
+    ],
+    "canonical_label": "编辑部开放全文"
+  }
+}

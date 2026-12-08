@@ -1,0 +1,13 @@
+.focusbox{padding:1.2rem 1.4rem;background:#eef4f7;border-left:4px solid #286775;margin:1.2rem 0}
+.focusbox h2,.practice h2{margin-top:0}
+.practice{border:1px solid #bfd1db;padding:1.2rem 1.4rem;border-radius:8px;margin:1.6rem 0}
+.practice button,.practice label{display:block;width:100%;text-align:left;border:1px solid #b6c7d3;border-radius:4px;padding:.65rem 1rem;margin:.5rem 0;background:white;color:var(--ink);font-size:1rem}
+.practice button:hover,.practice label:focus-within{background:#f0f5fa}
+.practice input{width:18px;height:18px;vertical-align:middle;margin-right:.6rem}
+.practice [role=status]{color:#234954;font-weight:500}
+.practice [role=status]:not(:empty){padding:.5rem .75rem;background:#edf6f4}
+.study-actions{display:flex;flex-wrap:wrap;align-items:center;gap:12px}.source-meta a{margin-right:.6rem}
+@media print{header,footer,.skip,.pager,.study-actions,.crumb{display:none}.reading,article{max-width:none;padding:0;border:0}.focusbox{break-inside:avoid}}
+
+
+button[hidden]{display:none}

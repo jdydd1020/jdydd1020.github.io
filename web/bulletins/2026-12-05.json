@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-05",
+  "summary": "截至北京时间 11:00，四刊可核实的记录中，未发现 12 月 4–5 日新发表、适合入库的民用铝加工论文。今天补录两篇已发表论文，配合第四课《热轧与冷轧》练习。读第一篇时，先猜猜两组板的杯口起伏在退火后会怎样变化，再对照表 6。",
+  "coverage": "《中国有色金属学报》中文版当期 26 篇，核完 183 条在线首发，最新为 12 月 1 日。英文版编辑部当期 26 篇，最新录用栏为空。Elsevier 待刊页返回 403，本次未能读取。Metallurgical and Materials Transactions A 在线首发 52 篇，最新为 12 月 3 日，12 月卷期 39 篇。《有色金属材料与工程》最新公开目录为第 47 卷第 3 期，共 8 篇，未找到独立首发栏目。11 月 28 日以来，前三刊在 Crossref 有索引变动的唯一 DOI 分别为 0、378 和 581 个。本期的铝铁合金论文已在 11 月刊出，11 月 28 日更新了登记信息。",
+  "papers": [
+    {
+      "id": "J03",
+      "journal": "1003-6326",
+      "doi": "10.1016/S1003-6326(24)66663-X",
+      "date": "历史补录 · 2025 年 1 月第 35 卷第 1 期，30–44 页，在线首发日期待核",
+      "title": "Influence of symmetric and asymmetric rolling on texture evolution of work-hardened AA 5xxx aluminium alloy",
+      "authors": "Matjaž Godec、Stefan Zaefferer、Jakob Kraner、Črtomir Donik、Irena Paulin",
+      "url": "https://tnmsc.csu.edu.cn/EN/PDF/10.1016/S1003-6326%2824%2966663-X",
+      "locator": "开放正文 §2、表 3，第 32–33 页；§3.4、表 6，第 40–41 页",
+      "take": "AA5454 板冲杯时，等速冷轧样在退火前的杯口起伏较小，退火后则是差速冷轧样较小。",
+      "limit": "适用于文中 AA5454 热轧来料、实验室单道次冷轧和退火制度。量产多道次及其他牌号需另行验证。"
+    },
+    {
+      "id": "J04",
+      "journal": "1003-6326",
+      "doi": "10.1016/S1003-6326(26)67125-7",
+      "date": "历史补录 · 2026 年第 36 卷第 10 期，2778–2797 页，编辑部标注 11 月 10 日刊出，在线首发日期待核",
+      "title": "Effects of erbium on mechanical properties, recrystallization behavior, and corrosion behavior of Al−Fe alloy sheet",
+      "authors": "Hao-qing Tang、Hong-ying Li、Yan-bin Jiang、Ming Nie、Zhong-ao Wang、Xiang Xiao、Zhong-fei Ye、Xiang-hua Hu",
+      "url": "https://tnmsc.csu.edu.cn/EN/PDF/10.1016/S1003-6326%2826%2967125-7",
+      "locator": "开放正文 §2、表 1、图 1，第 2779–2780 页；表 2，第 2784 页；图 9、16，第 2785、2791 页",
+      "take": "四组 Al–Fe 试验板冷轧后均在 300 ℃ 保温 1 小时。铒含量从 0 增至 0.5%（质量分数）时，沿轧向测得的抗拉强度从 103 增至 118 MPa。",
+      "limit": "适用于论文的 Al–Fe 成分、轧制路线及试样。再结晶比例由硬度变化估算，换用其他合金、厚度或退火路线需重新取证。"
+    }
+  ]
+}
